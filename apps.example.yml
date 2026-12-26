@@ -1,0 +1,14 @@
+# 复制为你的 Hexo 站点 source/_data/apps.yml，然后在页面中写入 {% apps_center %}
+
+- category: 示例分类
+  name: ExampleApp
+  version: v1.0.0
+  platform: Android
+  desc: 这里填写应用简介。
+  repo: https://github.com/username/ExampleApp
+  release: https://github.com/username/ExampleApp/releases/latest
+  updated: "2026-01-01"
+  stars: 0
+  icon: fa-solid fa-cubes
+  # icon_url: /images/apps/example.webp
+  color: "#2563eb"

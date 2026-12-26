@@ -1142,3 +1142,16 @@ CDN:
     # valine:
     # waline_css:
     # waline_js:
+
+# --------------------------------------
+# Custom Enhancements (Chengeeker fork)
+# See README_CUSTOM.md for details.
+# --------------------------------------
+
+# Seamless full-page wallpaper & zero-flash navigation
+seamless_wallpaper: false
+seamless_wallpaper_fallback_bg: '#101218'
+
+# Built-in {% apps_center %} tag with collapsible categories & sorting
+apps_center:
+  enable: true
