@@ -10,12 +10,12 @@
 
 一個現代、美觀且功能豐富的 Hexo 主題
 
-![master version](https://img.shields.io/github/package-json/v/jerryc127/hexo-theme-butterfly/master?color=%231ab1ad&label=master)
-![dev version](https://img.shields.io/github/package-json/v/jerryc127/hexo-theme-butterfly/dev?label=dev)
+![master version](https://img.shields.io/github/package-json/v/Chengeeker/hexo-theme-butterfly/master?color=%231ab1ad&label=master)
+![dev version](https://img.shields.io/github/package-json/v/Chengeeker/hexo-theme-butterfly/dev?label=dev)
 ![npm version](https://img.shields.io/npm/v/hexo-theme-butterfly?color=%23bf00ff)
 ![hexo version](https://img.shields.io/badge/hexo-5.3.0+-0e83cd)
-![license](https://img.shields.io/github/license/jerryc127/hexo-theme-butterfly?color=FF5531)
-![GitHub stars](https://img.shields.io/github/stars/jerryc127/hexo-theme-butterfly?style=social)
+![license](https://img.shields.io/github/license/Chengeeker/hexo-theme-butterfly?color=FF5531)
+![GitHub stars](https://img.shields.io/github/stars/Chengeeker/hexo-theme-butterfly?style=social)
 
 📢 **線上預覽**：[Butterfly 官方](https://butterfly.js.org/) | [CrazyWong 部落格](https://blog.crazywong.com/)
 
@@ -59,12 +59,12 @@
 
 ```bash
 # 安裝穩定版本（推薦）
-git clone -b master --depth 1 https://github.com/jerryc127/hexo-theme-butterfly.git themes/butterfly
+git clone -b master --depth 1 https://github.com/Chengeeker/hexo-theme-butterfly.git themes/butterfly
 ```
 
 ```bash
 # 安裝開發版本（搶先體驗新功能）
-git clone -b dev --depth 1 https://github.com/jerryc127/hexo-theme-butterfly.git themes/butterfly
+git clone -b dev --depth 1 https://github.com/Chengeeker/hexo-theme-butterfly.git themes/butterfly
 ```
 
 > 📁 如果 `themes/butterfly` 已存在，請先刪除或重新命名，否則目標資料夾不是空的，`git clone` 會失敗。
@@ -72,7 +72,7 @@ git clone -b dev --depth 1 https://github.com/jerryc127/hexo-theme-butterfly.git
 #### 方式二：npm 安裝
 
 ```bash
-npm install hexo-theme-butterfly
+npm install https://github.com/Chengeeker/hexo-theme-butterfly/archive/refs/heads/dev.tar.gz
 ```
 
 > ⚠️ **注意**：npm 安裝不會在 `themes/` 底下建立資料夾，主題會放在 `node_modules/` 中。
@@ -123,7 +123,7 @@ git pull
 npm update hexo-theme-butterfly
 ```
 
-升級前請先備份設定。升級後請到 [Releases](https://github.com/jerryc127/hexo-theme-butterfly/releases) 查看 `_config` 的變更，並同步到 `_config.butterfly.yml`。
+升級前請先備份設定。升級後請到 [Releases](https://github.com/Chengeeker/hexo-theme-butterfly/releases) 查看 `_config` 的變更，並同步到 `_config.butterfly.yml`。
 
 <a id="theme-features"></a>
 
@@ -192,7 +192,7 @@ npm update hexo-theme-butterfly
 
 感謝每一位為 Butterfly 付出過的貢獻者！
 
-[![Contributors](https://contrib.rocks/image?repo=jerryc127/hexo-theme-butterfly)](https://github.com/jerryc127/hexo-theme-butterfly/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=Chengeeker/hexo-theme-butterfly)](https://github.com/Chengeeker/hexo-theme-butterfly/graphs/contributors)
 
 <a id="screenshots"></a>
 
@@ -213,7 +213,7 @@ npm update hexo-theme-butterfly
 
 ## ⭐ Star 趨勢
 
-[![Star History Chart](https://api.star-history.com/svg?repos=jerryc127/hexo-theme-butterfly&type=Date)](https://star-history.com/#jerryc127/hexo-theme-butterfly&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=Chengeeker/hexo-theme-butterfly&type=Date)](https://star-history.com/#Chengeeker/hexo-theme-butterfly&Date)
 
 <a id="get-help"></a>
 
@@ -223,11 +223,11 @@ npm update hexo-theme-butterfly
 
 ### 💬 取得協助
 
-- 🐛 **發現問題？** 開一個 [Issue](https://github.com/jerryc127/hexo-theme-butterfly/issues)，我們一起解決。
-- 💡 **有好想法？** 到 [Discussions](https://github.com/jerryc127/hexo-theme-butterfly/discussions) 分享。
+- 🐛 **發現問題？** 開一個 [Issue](https://github.com/Chengeeker/hexo-theme-butterfly/issues)，我們一起解決。
+- 💡 **有好想法？** 到 [Discussions](https://github.com/Chengeeker/hexo-theme-butterfly/discussions) 分享。
 - 📚 **剛開始使用？** 閱讀[官方文檔](https://butterfly.js.org/)。
 - ❓ **卡住了？** 查看[主題問答](https://butterfly.js.org/posts/98d20436/)，那裡整理了常見問題與排錯方法。
-- 📦 **想了解更新？** 查看 [Releases](https://github.com/jerryc127/hexo-theme-butterfly/releases)，裡面有版本說明與 `_config` 變更。
+- 📦 **想了解更新？** 查看 [Releases](https://github.com/Chengeeker/hexo-theme-butterfly/releases)，裡面有版本說明與 `_config` 變更。
 - 💬 **想聊聊？** 加入 [Telegram 群組](https://t.me/bu2fly)。
 
 ### 🎯 參與貢獻

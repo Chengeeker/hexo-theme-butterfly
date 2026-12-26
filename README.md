@@ -10,12 +10,12 @@
 
 A modern, elegant, and feature-rich theme for Hexo
 
-![master version](https://img.shields.io/github/package-json/v/jerryc127/hexo-theme-butterfly/master?color=%231ab1ad&label=master)
-![dev version](https://img.shields.io/github/package-json/v/jerryc127/hexo-theme-butterfly/dev?label=dev)
+![master version](https://img.shields.io/github/package-json/v/Chengeeker/hexo-theme-butterfly/master?color=%231ab1ad&label=master)
+![dev version](https://img.shields.io/github/package-json/v/Chengeeker/hexo-theme-butterfly/dev?label=dev)
 ![npm version](https://img.shields.io/npm/v/hexo-theme-butterfly?color=%23bf00ff)
 ![hexo version](https://img.shields.io/badge/hexo-5.3.0+-0e83cd)
-![license](https://img.shields.io/github/license/jerryc127/hexo-theme-butterfly?color=FF5531)
-![GitHub stars](https://img.shields.io/github/stars/jerryc127/hexo-theme-butterfly?style=social)
+![license](https://img.shields.io/github/license/Chengeeker/hexo-theme-butterfly?color=FF5531)
+![GitHub stars](https://img.shields.io/github/stars/Chengeeker/hexo-theme-butterfly?style=social)
 
 📢 **Demo**: [Official Site](https://butterfly.js.org/) | [CrazyWong's Blog](https://blog.crazywong.com/)
 
@@ -59,12 +59,12 @@ Run the following in your Hexo blog root:
 
 ```bash
 # Stable release (recommended)
-git clone -b master --depth 1 https://github.com/jerryc127/hexo-theme-butterfly.git themes/butterfly
+git clone -b master --depth 1 https://github.com/Chengeeker/hexo-theme-butterfly.git themes/butterfly
 ```
 
 ```bash
 # Development branch (early access to new features)
-git clone -b dev --depth 1 https://github.com/jerryc127/hexo-theme-butterfly.git themes/butterfly
+git clone -b dev --depth 1 https://github.com/Chengeeker/hexo-theme-butterfly.git themes/butterfly
 ```
 
 > 📁 If `themes/butterfly` already exists, remove or rename it first; `git clone` will fail if the target folder isn't empty.
@@ -72,7 +72,7 @@ git clone -b dev --depth 1 https://github.com/jerryc127/hexo-theme-butterfly.git
 #### Option 2: npm
 
 ```bash
-npm install hexo-theme-butterfly
+npm install https://github.com/Chengeeker/hexo-theme-butterfly/archive/refs/heads/dev.tar.gz
 ```
 
 > ⚠️ **Note**: npm doesn't create a folder under `themes/`; the theme goes into `node_modules/` instead.
@@ -123,7 +123,7 @@ git pull
 npm update hexo-theme-butterfly
 ```
 
-Before upgrading, back up your config. After upgrading, check [Releases](https://github.com/jerryc127/hexo-theme-butterfly/releases) for `_config` changes and merge them into `_config.butterfly.yml`.
+Before upgrading, back up your config. After upgrading, check [Releases](https://github.com/Chengeeker/hexo-theme-butterfly/releases) for `_config` changes and merge them into `_config.butterfly.yml`.
 
 <a id="theme-features"></a>
 
@@ -192,7 +192,7 @@ Before upgrading, back up your config. After upgrading, check [Releases](https:/
 
 Thanks to everyone who has contributed to Butterfly!
 
-[![Contributors](https://contrib.rocks/image?repo=jerryc127/hexo-theme-butterfly)](https://github.com/jerryc127/hexo-theme-butterfly/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=Chengeeker/hexo-theme-butterfly)](https://github.com/Chengeeker/hexo-theme-butterfly/graphs/contributors)
 
 <a id="screenshots"></a>
 
@@ -213,7 +213,7 @@ Thanks to everyone who has contributed to Butterfly!
 
 ## ⭐ Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=jerryc127/hexo-theme-butterfly&type=Date)](https://star-history.com/#jerryc127/hexo-theme-butterfly&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=Chengeeker/hexo-theme-butterfly&type=Date)](https://star-history.com/#Chengeeker/hexo-theme-butterfly&Date)
 
 <a id="get-help"></a>
 
@@ -223,11 +223,11 @@ We believe open source thrives on participation. Whether you're a developer, a d
 
 ### 💬 Get Help & Support
 
-- 🐛 **Found a bug?** → [Open an issue](https://github.com/jerryc127/hexo-theme-butterfly/issues) and let's fix it together.
-- 💡 **Have an idea?** → [Start a discussion](https://github.com/jerryc127/hexo-theme-butterfly/discussions) to share it.
+- 🐛 **Found a bug?** → [Open an issue](https://github.com/Chengeeker/hexo-theme-butterfly/issues) and let's fix it together.
+- 💡 **Have an idea?** → [Start a discussion](https://github.com/Chengeeker/hexo-theme-butterfly/discussions) to share it.
 - 📚 **New to Butterfly?** → Read the [documentation](https://butterfly.js.org/).
 - ❓ **Stuck?** → Check the [FAQ](https://butterfly.js.org/en/posts/butterfly-docs-en-theme-question/) for common problems and fixes.
-- 📦 **What's new?** → See [Releases](https://github.com/jerryc127/hexo-theme-butterfly/releases) for version notes and `_config` changes.
+- 📦 **What's new?** → See [Releases](https://github.com/Chengeeker/hexo-theme-butterfly/releases) for version notes and `_config` changes.
 - 💬 **Want to chat?** → Join the [Telegram group](https://t.me/bu2fly).
 
 ### 🎯 Contributing
