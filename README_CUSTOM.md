@@ -2,6 +2,12 @@
 
 本分支基于上游 [jerryc127/hexo-theme-butterfly](https://github.com/jerryc127/hexo-theme-butterfly) `5.7.3`（`dev`），保留上游原有许可与文档，仅增量集成通用主题层改进，不包含任何个人文章、壁纸或独立插件源码。
 
+## 环境要求
+
+- **Hexo**：`8.x` 及以上（已于 `8.1.2` 验证，旧版本不保证兼容）
+- **Node.js**：`22 LTS` 及以上（CI 已于 `22`、本机已于 `26.x` 验证）
+- **渲染器**：`hexo-renderer-pug` `3.x`、`hexo-renderer-stylus` `3.x`
+
 ## 相比上游的定制改动
 
 1. **无缝全页壁纸 & 首帧防闪白**（`_config.yml`：`seamless_wallpaper`）

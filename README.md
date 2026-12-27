@@ -41,8 +41,9 @@ A modern, elegant, and feature-rich theme for Hexo
 
 ## 📋 Requirements
 
-- **Hexo**: 5.3.0 or later
-- **Node.js**: 18 or later (`hexo-util` 4.x requires it)
+- **Hexo**: 8.x or later (tested on `8.1.2`; older versions are not guaranteed to be compatible)
+- **Node.js**: 22 LTS or later (tested on `22` in CI and `26.x` locally)
+- **Renderers**: `hexo-renderer-pug` `3.x`, `hexo-renderer-stylus` `3.x`
 - **Git**: only needed for Git installs
 
 <a id="quick-start"></a>

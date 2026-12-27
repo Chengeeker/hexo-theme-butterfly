@@ -41,8 +41,9 @@
 
 ## 📋 環境要求
 
-- **Hexo**：5.3.0 或以上
-- **Node.js**：18 或以上（`hexo-util` 4.x 的要求）
+- **Hexo**：8.x 或以上（已於 `8.1.2` 驗證，舊版本不保證相容）
+- **Node.js**：22 LTS 或以上（CI 已於 `22`、本機已於 `26.x` 驗證）
+- **渲染器**：`hexo-renderer-pug` `3.x`、`hexo-renderer-stylus` `3.x`
 - **Git**：僅 Git 安裝需要
 
 <a id="quick-start"></a>
