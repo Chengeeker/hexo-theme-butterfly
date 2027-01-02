@@ -4,7 +4,7 @@
  * - Real-time finger-tracking swipe-right-to-close on sidebar drawer
  * - Immediate drawer & search dismissal + top progress bar + PJAX HTML memory cache
  * - Drawer-open & touchstart prefetching with in-flight Promise deduplication
- * - Active route highlight, mobile TOC backdrop mask, double-init guard, and auto i18n
+ * - Active route highlight, mobile TOC backdrop mask, and double-init guard
  */
 
 (() => {
@@ -16,11 +16,6 @@
   const SENTINEL_FLAG = '__muiOverlay';
   const CACHE_TTL_MS = 5 * 60 * 1000;
   const CACHE_MAX = 16;
-
-  const isChinese = /^zh/i.test(document.documentElement.lang || '');
-  const LABELS = isChinese
-    ? { swipeHint: '右滑关闭', closeSidebar: '关闭侧边栏' }
-    : { swipeHint: 'Swipe right', closeSidebar: 'Close sidebar' };
 
   const isMobileViewport = () =>
     window.innerWidth <= 900 ||
@@ -425,29 +420,6 @@
     };
   }
 
-  function ensureDrawerHeader() {
-    const { drawer } = getSidebarEls();
-    if (!drawer || drawer.querySelector('.mui-drawer-header')) return;
-
-    const header = document.createElement('div');
-    header.className = 'mui-drawer-header';
-
-    const hint = document.createElement('span');
-    hint.className = 'mui-drawer-hint';
-    hint.textContent = LABELS.swipeHint;
-
-    const closeBtn = document.createElement('button');
-    closeBtn.type = 'button';
-    closeBtn.className = 'mui-drawer-close';
-    closeBtn.setAttribute('aria-label', LABELS.closeSidebar);
-    closeBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
-    closeBtn.addEventListener('click', () => closeSidebar());
-
-    header.appendChild(hint);
-    header.appendChild(closeBtn);
-    drawer.insertBefore(header, drawer.firstChild);
-  }
-
   function markActiveSidebarLink() {
     const { drawer } = getSidebarEls();
     if (!drawer) return;
@@ -483,7 +455,6 @@
   function openSidebar() {
     const { drawer, mask, toggle } = getSidebarEls();
     if (!drawer || !mask) return;
-    ensureDrawerHeader();
     clearDragStyles(drawer, mask);
 
     sidebarOpen = true;
@@ -825,7 +796,6 @@
   function init() {
     document.documentElement.classList.add('mui-ready');
 
-    ensureDrawerHeader();
     markActiveSidebarLink();
     bindGlobalClicks();
     bindSwipeGesture();
