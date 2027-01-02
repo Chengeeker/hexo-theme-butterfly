@@ -34,12 +34,12 @@ body{background:transparent!important}
   }
 
   if (appsEnabled) {
-    headInject += `<link rel="stylesheet" href="${root}/css/_custom/apps-center.css">`
+    headInject += `<link rel="stylesheet" href="${root}/css/custom/apps-center.css">`
   }
 
   if (mobileUiEnabled) {
-    headInject += `<link rel="stylesheet" href="${root}/css/_custom/mobile-ui.css">`
-    bodyInject += `<script src="${root}/js/_custom/mobile-ui.js" defer></script>`
+    headInject += `<link rel="stylesheet" href="${root}/css/custom/mobile-ui.css">`
+    bodyInject += `<script src="${root}/js/custom/mobile-ui.js" defer></script>`
   }
 
   let output = html
