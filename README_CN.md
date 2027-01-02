@@ -10,16 +10,14 @@
 
 一個現代、美觀且功能豐富的 Hexo 主題
 
-![master version](https://img.shields.io/github/package-json/v/Chengeeker/hexo-theme-butterfly/master?color=%231ab1ad&label=master)
 ![dev version](https://img.shields.io/github/package-json/v/Chengeeker/hexo-theme-butterfly/dev?label=dev)
-![npm version](https://img.shields.io/npm/v/hexo-theme-butterfly?color=%23bf00ff)
-![hexo version](https://img.shields.io/badge/hexo-5.3.0+-0e83cd)
+![hexo version](https://img.shields.io/badge/hexo-8.x+-0e83cd)
 ![license](https://img.shields.io/github/license/Chengeeker/hexo-theme-butterfly?color=FF5531)
 ![GitHub stars](https://img.shields.io/github/stars/Chengeeker/hexo-theme-butterfly?style=social)
 
 📢 **線上預覽**：[Butterfly 官方](https://butterfly.js.org/) | [CrazyWong 部落格](https://blog.crazywong.com/)
 
-📖 **完整文檔**：[中文文檔](https://butterfly.js.org/posts/21cfbf15/) | [English](https://butterfly.js.org/en/posts/butterfly-docs-en-get-started/)
+📖 **完整文檔**：[中文文檔](https://butterfly.js.org/posts/21cfbf15/) | [English](https://butterfly.js.org/en/posts/butterfly-docs-en-get-started/) | [客製化增強說明](./README_CUSTOM.md)
 
 ![Butterfly 主題預覽](https://cdn.jsdelivr.net/gh/jerryc127/CDN@m2/img/theme-butterfly-readme.png)
 
@@ -44,7 +42,7 @@
 - **Hexo**：8.x 或以上（已於 `8.1.2` 驗證，舊版本不保證相容）
 - **Node.js**：22 LTS 或以上（CI 已於 `22`、本機已於 `26.x` 驗證）
 - **渲染器**：`hexo-renderer-pug` `3.x`、`hexo-renderer-stylus` `3.x`
-- **Git**：僅 Git 安裝需要
+- **Git**：用於複製與更新主題
 
 <a id="quick-start"></a>
 
@@ -52,31 +50,15 @@
 
 ### 💾 安裝方式
 
-#### 方式一：Git 安裝（推薦）
-
-> 💡 **提示**：如果您在中國大陸連線 GitHub 較慢，可以使用 [Gitee 鏡像](https://gitee.com/immyw/hexo-theme-butterfly.git)。
+> ⚠️ **注意**：本客製化分支**未發布至 npm**，請直接使用下方 Git 方式安裝，以免誤裝上游 `hexo-theme-butterfly` 套件。
 
 在 Hexo 部落格根目錄執行以下指令：
 
 ```bash
-# 安裝穩定版本（推薦）
-git clone -b master --depth 1 https://github.com/Chengeeker/hexo-theme-butterfly.git themes/butterfly
-```
-
-```bash
-# 安裝開發版本（搶先體驗新功能）
 git clone -b dev --depth 1 https://github.com/Chengeeker/hexo-theme-butterfly.git themes/butterfly
 ```
 
 > 📁 如果 `themes/butterfly` 已存在，請先刪除或重新命名，否則目標資料夾不是空的，`git clone` 會失敗。
-
-#### 方式二：npm 安裝
-
-```bash
-npm install https://github.com/Chengeeker/hexo-theme-butterfly/archive/refs/heads/dev.tar.gz
-```
-
-> ⚠️ **注意**：npm 安裝不會在 `themes/` 底下建立資料夾，主題會放在 `node_modules/` 中。
 
 ### ⚙️ 啟用與設定
 
@@ -89,14 +71,10 @@ npm install https://github.com/Chengeeker/hexo-theme-butterfly/archive/refs/head
 2. **複製主題設定**（建議，這樣升級時才不會覆蓋您的設定）：
 
    ```bash
-   # Git 安裝
    cp themes/butterfly/_config.yml _config.butterfly.yml
-
-   # npm 安裝
-   cp node_modules/hexo-theme-butterfly/_config.yml _config.butterfly.yml
    ```
 
-   > 💡 Hexo 5+ 會自動讀取根目錄的 `_config.butterfly.yml`。Windows 請使用 `copy themes\butterfly\_config.yml _config.butterfly.yml`（Git 安裝）或 `copy node_modules\hexo-theme-butterfly\_config.yml _config.butterfly.yml`（npm 安裝）。
+   > 💡 Hexo 5+ 會自動讀取根目錄的 `_config.butterfly.yml`。Windows 請使用 `copy themes\butterfly\_config.yml _config.butterfly.yml`。
    >
    > ⚠️ 之後只需修改 `_config.butterfly.yml`。請勿刪除主題內的 `_config.yml`，也不要將自訂檔案或圖片放進主題的 `source/` 資料夾，升級時可能會被覆蓋。
 
@@ -111,17 +89,9 @@ npm install https://github.com/Chengeeker/hexo-theme-butterfly/archive/refs/head
 
 ## 🔄 升級
 
-**Git 安裝**
-
 ```bash
 cd themes/butterfly
 git pull
-```
-
-**npm 安裝**
-
-```bash
-npm update hexo-theme-butterfly
 ```
 
 升級前請先備份設定。升級後請到 [Releases](https://github.com/Chengeeker/hexo-theme-butterfly/releases) 查看 `_config` 的變更，並同步到 `_config.butterfly.yml`。

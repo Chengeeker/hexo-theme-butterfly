@@ -1155,3 +1155,8 @@ seamless_wallpaper_fallback_bg: '#101218'
 # Built-in {% apps_center %} tag with collapsible categories & sorting
 apps_center:
   enable: true
+
+# Enhanced mobile drawer, swipe-to-close, Back-button overlay stack,
+# PJAX prefetch cache & top progress bar, TOC backdrop, and Liquid Glass hooks
+mobile_ui:
+  enable: true

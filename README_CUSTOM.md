@@ -1,4 +1,4 @@
-# Butterfly（个人定制分支 `5.7.3-cm.1`）
+# Butterfly（个人定制分支 `5.7.3-cm.2`）
 
 本分支基于上游 [jerryc127/hexo-theme-butterfly](https://github.com/jerryc127/hexo-theme-butterfly) `5.7.3`（`dev`），保留上游原有许可与文档，仅增量集成通用主题层改进，不包含任何个人文章、壁纸或独立插件源码。
 
@@ -7,6 +7,12 @@
 - **Hexo**：`8.x` 及以上（已于 `8.1.2` 验证，旧版本不保证兼容）
 - **Node.js**：`22 LTS` 及以上（CI 已于 `22`、本机已于 `26.x` 验证）
 - **渲染器**：`hexo-renderer-pug` `3.x`、`hexo-renderer-stylus` `3.x`
+
+> **安装说明**：本定制分支未发布至 npm，请通过 Git 克隆安装（避免误装上游 `hexo-theme-butterfly`）：
+>
+> ```bash
+> git clone -b dev --depth 1 https://github.com/Chengeeker/hexo-theme-butterfly.git themes/butterfly
+> ```
 
 ## 相比上游的定制改动
 
@@ -25,6 +31,11 @@
      - 图标支持 `icon_url` 真实图片或 Font Awesome 徽章回退
 3. **图库加载加固**（历史提交 `6ee57a7`）
    - 增强 justified gallery 加载稳定性并补充错误提示
+4. **移动端 UI 与交互增强**（`_config.yml`：`mobile_ui.enable`，默认 `true`）
+   - **侧边栏抽屉重构**：宽度收敛至 `min(76vw, 292px)`，支持 `safe-area-inset-*` 安全区、内联 SVG `×` 关闭按钮、跟手右滑关闭（Swipe-to-Dismiss）、滚动穿透锁定及当前页面高亮
+   - **PJAX 安全返回键拦截**：在 `capture` 阶段接管 `popstate`，统一管理侧边栏、本地搜索弹窗、移动端文章目录 TOC 与液态玻璃面板，按返回键只关闭最顶层浮层，不退出网站或误重载
+   - **点击响应与跳转提速**：点击即收起抽屉/搜索框，增加顶部加载进度条、`drawer-open` 与 `touchstart` 预取、PJAX HTML 内存缓存及并发请求复用
+   - **全站移动端细节与液态玻璃联动**：移动端 TOC 磨砂遮罩、搜索弹窗 `100dvh` 弹性布局、顶栏/分页按钮触控热区扩大、禁用触屏黏滞 hover、短入场动画与 `100dvh` 首屏；自动兼容 `Hexo-Butterfly-Glass` 液态玻璃系统（随开关联动，独立使用时自动回退原生配色）
 
 ## 独立配套插件（不混入本主题仓库）
 

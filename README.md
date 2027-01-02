@@ -10,16 +10,14 @@
 
 A modern, elegant, and feature-rich theme for Hexo
 
-![master version](https://img.shields.io/github/package-json/v/Chengeeker/hexo-theme-butterfly/master?color=%231ab1ad&label=master)
 ![dev version](https://img.shields.io/github/package-json/v/Chengeeker/hexo-theme-butterfly/dev?label=dev)
-![npm version](https://img.shields.io/npm/v/hexo-theme-butterfly?color=%23bf00ff)
-![hexo version](https://img.shields.io/badge/hexo-5.3.0+-0e83cd)
+![hexo version](https://img.shields.io/badge/hexo-8.x+-0e83cd)
 ![license](https://img.shields.io/github/license/Chengeeker/hexo-theme-butterfly?color=FF5531)
 ![GitHub stars](https://img.shields.io/github/stars/Chengeeker/hexo-theme-butterfly?style=social)
 
 📢 **Demo**: [Official Site](https://butterfly.js.org/) | [CrazyWong's Blog](https://blog.crazywong.com/)
 
-📖 **Documentation**: [English](https://butterfly.js.org/en/posts/butterfly-docs-en-get-started/) | [中文文檔](https://butterfly.js.org/posts/21cfbf15/)
+📖 **Documentation**: [English](https://butterfly.js.org/en/posts/butterfly-docs-en-get-started/) | [中文文檔](https://butterfly.js.org/posts/21cfbf15/) | [Custom Enhancements](./README_CUSTOM.md)
 
 ![Butterfly Theme Preview](https://cdn.jsdelivr.net/gh/jerryc127/CDN@m2/img/theme-butterfly-readme.png)
 
@@ -44,7 +42,7 @@ A modern, elegant, and feature-rich theme for Hexo
 - **Hexo**: 8.x or later (tested on `8.1.2`; older versions are not guaranteed to be compatible)
 - **Node.js**: 22 LTS or later (tested on `22` in CI and `26.x` locally)
 - **Renderers**: `hexo-renderer-pug` `3.x`, `hexo-renderer-stylus` `3.x`
-- **Git**: only needed for Git installs
+- **Git**: required to clone and update the theme
 
 <a id="quick-start"></a>
 
@@ -52,31 +50,15 @@ A modern, elegant, and feature-rich theme for Hexo
 
 ### 💾 Installation
 
-#### Option 1: Git (Recommended)
-
-> 💡 **Tip**: If GitHub access is slow from mainland China, use the [Gitee mirror](https://gitee.com/immyw/hexo-theme-butterfly.git).
+> ⚠️ **Note**: This customized fork is **not published on npm**. Please install via Git below to avoid accidentally installing the upstream `hexo-theme-butterfly` package.
 
 Run the following in your Hexo blog root:
 
 ```bash
-# Stable release (recommended)
-git clone -b master --depth 1 https://github.com/Chengeeker/hexo-theme-butterfly.git themes/butterfly
-```
-
-```bash
-# Development branch (early access to new features)
 git clone -b dev --depth 1 https://github.com/Chengeeker/hexo-theme-butterfly.git themes/butterfly
 ```
 
 > 📁 If `themes/butterfly` already exists, remove or rename it first; `git clone` will fail if the target folder isn't empty.
-
-#### Option 2: npm
-
-```bash
-npm install https://github.com/Chengeeker/hexo-theme-butterfly/archive/refs/heads/dev.tar.gz
-```
-
-> ⚠️ **Note**: npm doesn't create a folder under `themes/`; the theme goes into `node_modules/` instead.
 
 ### ⚙️ Enable & Configure
 
@@ -89,14 +71,10 @@ npm install https://github.com/Chengeeker/hexo-theme-butterfly/archive/refs/head
 2. **Copy the theme config** (recommended, so upgrades don't overwrite your settings):
 
    ```bash
-   # Git install
    cp themes/butterfly/_config.yml _config.butterfly.yml
-
-   # npm install
-   cp node_modules/hexo-theme-butterfly/_config.yml _config.butterfly.yml
    ```
 
-   > 💡 Hexo 5+ automatically loads `_config.butterfly.yml` from the blog root. On Windows, use `copy themes\butterfly\_config.yml _config.butterfly.yml` for Git installs, or `copy node_modules\hexo-theme-butterfly\_config.yml _config.butterfly.yml` for npm installs.
+   > 💡 Hexo 5+ automatically loads `_config.butterfly.yml` from the blog root. On Windows, use `copy themes\butterfly\_config.yml _config.butterfly.yml`.
    >
    > ⚠️ After this, edit only `_config.butterfly.yml`. Don't delete the theme's own `_config.yml`, and keep custom files and images out of the theme's `source/` folder — upgrades may overwrite them.
 
@@ -111,17 +89,9 @@ npm install https://github.com/Chengeeker/hexo-theme-butterfly/archive/refs/head
 
 ## 🔄 Upgrade
 
-**Git install**
-
 ```bash
 cd themes/butterfly
 git pull
-```
-
-**npm install**
-
-```bash
-npm update hexo-theme-butterfly
 ```
 
 Before upgrading, back up your config. After upgrading, check [Releases](https://github.com/Chengeeker/hexo-theme-butterfly/releases) for `_config` changes and merge them into `_config.butterfly.yml`.
